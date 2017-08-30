@@ -1,5 +1,3 @@
-# Customization
-
 **Note**: For best formatting, download and use [Notepad++](https://notepad-plus-plus.org) to edit any of the HUD files. Comment (or commenting) refers to placing two forward slashes (`//`) before a line of code so it will not be read, while uncommenting refers to deleting the two forward slashes.
 
 * [Fonts](#fonts)
