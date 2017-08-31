@@ -16,13 +16,13 @@ nühud contains two fonts: *Cabin*, which is the default font used, and *Roboto*
 The color of various HUD elements e.g., Buffed HP, Ammo in Reserve, Charge Meter, etc., can be modified in `resource\scheme\colors.res` using the RGBA color space.
 
 ## Scoreboard
-nühud's scoreboard can be changed from 12v12 to 6v6 either using the *Scoreboard* button the main menu or toggling `cl_hud_minmode` `0` and `1` in console. There is an alternative scoreboard that has the minmode 6v6 scoreboard resized and aligned to the right of the screen (while maintaining the original 12v12 scoreboard). To use this alternative scoreboard, navigate to `resource\ui\scoreboard.res`, comment `#base "scoreboard_default.res"` and uncomment `#base "scoreboard_alt6s.res"`.
+nühud's scoreboard can be changed from 12v12 to 6v6 either using the *Scoreboard* button on the main menu or toggling `cl_hud_minmode` `0` and `1` in console. There is an alternative scoreboard that has the minmode 6v6 scoreboard resized and aligned to the right of the screen (while maintaining the original 12v12 scoreboard). To use this alternative scoreboard, navigate to `resource\ui\scoreboard.res`, comment `#base "scoreboard_default.res"` and uncomment `#base "scoreboard_alt6s.res"`.
 
 ## Medic HUD
 The Medic HUD has a few customizable options. You can use a small charge percentage that appears below your crosshair by navigating to `resource\ui\hudmediccharge.res"` and uncommenting `#base "hudmediccharge_scl.res"`. In the same file, you also have a couple of alternative Medic HUD layouts:
 
 * `#base "hudmediccharge_center.res"` – smaller charge percent above the default charge meter
-* `#base "hudmediccharge_bottom.res"` – full screen width charge meter at the bottom of the screen
+* `#base "hudmediccharge_bottom.res"` – screen wide charge meter at the bottom of the screen
 
 Comment `#base "hudmediccharge_default.res"` and uncomment your preferred layout listed.
 
