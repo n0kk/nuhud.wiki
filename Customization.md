@@ -2,11 +2,10 @@
 
 * [Fonts](#fonts)
 * [Colors](#colors)
+* [Rounded Box Health](#rounded-box-health)
 * [Scoreboard](#scoreboard)
 * [Medic HUD](#medic-hud)
 * [Crosshairs](#crosshairs)
-* [Damage Indicators](#damage-indicators)
-* [Main Menu](#main-menu)
 * [Home Server](#home-server)
 
 ## Fonts
@@ -14,6 +13,9 @@ nühud contains two fonts: *Cabin*, which is the default font used, and *Roboto*
 
 ## Colors
 The color of various HUD elements e.g., Buffed HP, Ammo in Reserve, Charge Meter, etc., can be modified in `resource\scheme\colors.res` using the RGBA color space.
+
+## Rounded Box Health
+An alternative health buff and low buff health animation using round panels can be used by navigating to `scripts\hudanimations_manifest.txt`, commenting `"file" "scripts/hudanimations_health.txt"`, and uncommenting `"file" "scripts/hudanimations_healthbox.txt"`. It is very important only one of the health animations in the manifest is uncommented.
 
 ## Scoreboard
 nühud's scoreboard can be changed from 12v12 to 6v6 either using the *Scoreboard* button on the main menu or toggling `cl_hud_minmode` `0` and `1` in console. There is an alternative scoreboard that has the minmode 6v6 scoreboard resized and aligned to the right of the screen (while maintaining the original 12v12 scoreboard). To use this alternative scoreboard, navigate to `resource\ui\scoreboard.res`, comment `#base "scoreboard_default.res"` and uncomment `#base "scoreboard_alt6s.res"`.
@@ -30,12 +32,6 @@ Comment `#base "hudmediccharge_default.res"` and uncomment your preferred layout
 nühud comes with [KnucklesCrosses](http://www.teamfortress.tv/26790/official-knucklescrosses-release). Navigate to `scripts\xhairs.res` to find a few predefined crosshairs that can be used by changing the values of `visible` and `enabled` to `1`. The predefined crosshairs were aligned for 1920x1080, so if you are using a different resolution, you might need to realign them using `xpos`,`ypos`, and possibly adjusting their `wide` and `tall` values.
 
 More crosshairs can be found in `scripts\KnucklesCrosses.png`, which can be used with `KnucklesCrosses1` and `KnucklesCrosses2` by changing the `labelText` to the corresponding character in the image.
-
-## Damage Indicators
-An alternative longer, thinner style of the damage indicators can be used by navigating to `scripts/hudlayout.res`, commenting `#base "damageindicator_default.res"` and uncommenting `#base "damageindicator_thin.res"`.
-
-## Main Menu
-The main menu panel can be open and closed via the menu button at the top left. To disable this animation and have the menu always open, navigate to `scripts\hudanimations_manifest.txt` and comment `"file"		"scripts/hudanimations_mmenu.txt"`.
 
 ## Home Server
 A Home Server button can be found at the bottom of the main menu. To use, add `alias JoinHomeServer "connect <ip:port>"` to your `autoexec.cfg`.
