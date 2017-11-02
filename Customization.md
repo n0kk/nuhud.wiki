@@ -2,7 +2,7 @@
 
 * [Fonts](#fonts)
 * [Colors](#colors)
-* [Rounded Box Health](#rounded-box-health)
+* [Health](#health)
 * [Scoreboard](#scoreboard)
 * [Medic HUD](#medic-hud)
 * [Crosshairs](#crosshairs)
@@ -14,8 +14,8 @@ nühud contains two fonts: *Cabin*, which is the default font used, and *Roboto*
 ## Colors
 The color of various HUD elements e.g., Buffed HP, Ammo in Reserve, Charge Meter, etc., can be modified in `resource\scheme\colors.res` using the RGBA color space.
 
-## Rounded Box Health
-An alternative health buff and low buff health animation using round panels can be used by navigating to `scripts\hudanimations_manifest.txt`, commenting `"file" "scripts/hudanimations_health.txt"`, and uncommenting `"file" "scripts/hudanimations_healthbox.txt"`. It is very important only one of the health animations in the manifest is uncommented.
+## Health
+An alternative health buff and low buff health animation using round-cornered panels is available for your health, target ID health, and enemy kill cam health (tournament spectator health not included). To use, open `hudanimations_manifest.txt` in the `scripts` folder, comment the line containing `"file" "scripts/hudanimations_health.txt"`, and uncomment `"file" "scripts/hudanimations_healthbox.txt"`. It is very important *only one* of the health animations in the manifest is uncommented.
 
 ## Scoreboard
 nühud's scoreboard can be changed from 12v12 to 6v6 either using the *Scoreboard* button on the main menu or toggling `cl_hud_minmode` `0` and `1` in console. There is an alternative scoreboard that has the minmode 6v6 scoreboard resized and aligned to the right of the screen (while maintaining the original 12v12 scoreboard). To use this alternative scoreboard, navigate to `resource\ui\scoreboard.res`, comment `#base "scoreboard_default.res"` and uncomment `#base "scoreboard_alt6s.res"`.
