@@ -9,7 +9,7 @@
 * [Home Server](#home-server)
 
 ## Fonts
-nühud contains threes fonts: *Cabin*, which is the default font used, *Product Sans*, and *Roboto*. To use either Product Sans or Roboto, navigate to `resource\clientscheme.res`, comment `#base "scheme/fonts_Cabin.res"` and uncomment `#base "scheme/fonts_ProductSans.res"` or `#base "scheme/fonts_Roboto.res"`.
+nühud contains three fonts: *Cabin* (default), *Product Sans*, and *Roboto*. To use either Product Sans or Roboto, navigate to `resource\clientscheme.res`, comment `#base "scheme/fonts_Cabin.res"` and uncomment `#base "scheme/fonts_ProductSans.res"` or `#base "scheme/fonts_Roboto.res"`.
 
 ## Colors
 The color of various HUD elements e.g., Buffed HP, Ammo in Reserve, Charge Meter, etc., can be modified in `resource\scheme\colors.res` using the RGBA color space.
