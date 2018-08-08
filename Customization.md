@@ -5,7 +5,6 @@
 * [Health](#health)
 * [Scoreboard](#scoreboard)
 * [Medic HUD](#medic-hud)
-* [Crosshairs](#crosshairs)
 * [Home Server](#home-server)
 
 ## Fonts
@@ -29,7 +28,7 @@ It is very important *only one* of the health animations in the manifest is unco
 ## Scoreboard
 nühud's scoreboard can be changed from 12v12 to 6v6 either using the *Scoreboard* button on the main menu or toggling `cl_hud_minmode` `0` and `1` in console. 
 
-There is an alternative scoreboard that has the minmode 6v6 scoreboard resized and aligned to the right of the screen (while maintaining the original 12v12 scoreboard). To use this alternative scoreboard, navigate to `resource\ui\scoreboard.res`, comment `#base "scoreboard_default.res"` and uncomment `#base "scoreboard_alt6s.res"`.
+There is an alternative scoreboard that has the minmode 6v6 scoreboard resized and aligned to the right of the screen (while maintaining the original 12v12 scoreboard). To use this alternative scoreboard, navigate to `resource\ui\scoreboard.res` and uncomment `#base "scoreboard_alt6s.res"`.
 
 ## Medic HUD
 The Medic HUD has a few customizable options. You can use a small charge percentage that appears below your crosshair by navigating to `resource\ui\hudmediccharge.res"` and uncommenting `#base "hudmediccharge_scl.res"`. 
@@ -39,12 +38,7 @@ In the same file, you also have a couple of alternative Medic HUD layouts:
 * `#base "hudmediccharge_center.res"` – smaller charge percent above the default charge meter
 * `#base "hudmediccharge_bottom.res"` – screen wide charge meter at the bottom of the screen
 
-Comment `#base "hudmediccharge_default.res"` and uncomment your preferred layout listed.
-
-## Crosshairs
-nühud comes with [KnucklesCrosses](http://www.teamfortress.tv/26790/official-knucklescrosses-release). Navigate to `scripts\xhairs.res` to find a few predefined crosshairs that can be used by changing the values of `visible` and `enabled` to `1`. The predefined crosshairs were aligned for 1920x1080, so if you are using a different resolution, you might need to realign them using `xpos`,`ypos`, and possibly adjusting their `wide` and `tall` values.
-
-More crosshairs can be found in `scripts\KnucklesCrosses.png`, which can be used with `KnucklesCrosses1` and `KnucklesCrosses2` by changing the `labelText` to the corresponding character in the image.
+Uncomment *only one* Medic HUD listed to use.
 
 ## Home Server
 A Home Server button can be found at the bottom of the main menu. To use, add `alias JoinHomeServer "connect <ip:port>"` to your `autoexec.cfg`.
