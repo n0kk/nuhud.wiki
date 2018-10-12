@@ -46,7 +46,7 @@ Thanks to Pigby's [uwui](https://github.com/Pigby/uwui), you are able to easily 
 * The `wide` value affects the distance of the health, ammo, and Übercharge numbers. A  larger value increases the gap between these numbers.
 * The `tall` value affects only the item meter. Like the `ypos` value, this affects its vertical position. A larger value will also move the item meters further down the screen.
 
-There are other elements not bound to the Spacer control, and thus will be need to changed individually. These follow the same `xpos` and `ypos` positioning principles mentioned before. It's recommended you change the values of the Spacer first and only move the other controls once you've accomplished you're desired positions.
+There are other elements not bound to the Spacer control, and thus will need to be changed individually. These follow the same `xpos` and `ypos` positioning principles mentioned before. It's recommended you change the values of the Spacer first and only move the other controls once you've accomplished your desired positions.
 
 # 📁 scripts
 In the scripts folder, there is only one file that is used for HUD customization.
