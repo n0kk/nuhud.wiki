@@ -2,6 +2,13 @@
 
 Currently, there are two main places to customize nühud: the `customization` and `scripts` folders found in the root directory.
 
+# 📁 _cfg
+In the ``_cfg`` folder, you'll find a single file named ``valve.rc``. This file works similar to an ``autoexec.cfg`` file, in that it executes convars on the game's launch. This file's sole purpose is to remove the dashboard dimmer that pops up and obscures the rest of the main menu when you open up the "Find a Game" menu. 
+
+To enable, simply remove the underscore from the folder name. 
+
+**CAUTION**: This is disabled by default because the workaround is very much experimental; it may cause longer loading times on older PCs and it toggles the convar ``mat_antialias`` which may causes crashes and cause problems with custom FPS configs. Simply rename or delete the folder if you run into any issues.
+
 # 📁 customization
 Within the `customization` folder, you'll find several files that control various HUD elements which you'll be able to edit by changing certain control properties and variables. In each file, you'll find a brief description on how to edit these files.
 
